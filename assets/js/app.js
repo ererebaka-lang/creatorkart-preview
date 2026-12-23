@@ -63,6 +63,31 @@
     }));
   });
 
+
+  // Storefront product details. Replace the demo link with a real affiliate URL in production.
+  const productModalEl = document.getElementById("productModal");
+  document.querySelectorAll("[data-product-view]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const card = button.closest(".store-product");
+      if (!card || !productModalEl || !window.bootstrap) return;
+      const name = card.querySelector("h2")?.textContent.trim() || "Product";
+      const category = card.querySelector(".badge-soft")?.textContent.trim() || "Creator pick";
+      const meta = card.querySelector("p")?.textContent.trim() || "";
+      const commission = card.querySelector("strong")?.textContent.trim() || "";
+      const thumb = card.querySelector(".product-thumb");
+      const modalThumb = productModalEl.querySelector("[data-product-modal-thumb]");
+      productModalEl.querySelector("[data-product-modal-category]").textContent = category;
+      productModalEl.querySelector("[data-product-modal-title]").textContent = name;
+      productModalEl.querySelector("[data-product-modal-meta]").textContent = meta;
+      productModalEl.querySelector("[data-product-modal-commission]").textContent = commission;
+      modalThumb.textContent = thumb?.textContent.trim() || "CK";
+      modalThumb.className = `product-modal-thumb ${[...(thumb?.classList || [])].find((c) => c.startsWith("thumb-")) || "thumb-violet"}`;
+      const copyButton = productModalEl.querySelector("[data-product-modal-copy]");
+      copyButton.dataset.copy = `https://example.com/alya-picks/${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`;
+      bootstrap.Modal.getOrCreateInstance(productModalEl).show();
+    });
+  });
+
   document.querySelectorAll("[data-copy]").forEach((button) => {
     button.addEventListener("click", async () => {
       const value = button.dataset.copy;
