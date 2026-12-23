@@ -91,3 +91,103 @@ body.sidebar-collapsed{--ck-sidebar-width:88px}body.sidebar-collapsed .brand-tex
 }
 @media(max-width:575.98px){.topbar{padding:13px 16px}.page-wrap{padding:20px 16px 34px}.card-pad{padding:18px}.kpi-value{font-size:1.55rem}.calendar-day{min-height:74px;padding:7px}.calendar-event{font-size:.62rem}.auth-visual{padding:28px}.store-product{gap:12px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* CreatorKart 1.0.1 — responsive polish: consistent icons, buttons, fluid layout */
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video,canvas{max-width:100%}
+svg{display:block;flex:0 0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;line-height:1.2;text-align:center;white-space:normal;overflow-wrap:anywhere}
+.btn svg{width:18px;height:18px}
+.btn-sm{min-height:38px;padding:.45rem .8rem}
+.icon-btn{width:44px;height:44px;flex:0 0 44px;padding:0}
+.icon-btn svg,.side-link svg{width:20px;height:20px}
+.kpi-icon svg{width:22px;height:22px}
+.brand-mark svg{width:22px;height:22px}
+.search-box svg{width:18px;height:18px}
+.topbar{gap:10px;min-height:72px}
+.topbar .dropdown .btn{min-height:44px;padding:.35rem .7rem .35rem .4rem}
+.page-wrap{width:100%}
+h1,h2,h3,h4,p,.card-ck,.list-row{min-width:0;overflow-wrap:break-word}
+.card-ck{overflow:hidden}
+.kpi .d-flex,.list-row{gap:12px}
+.list-row>*{min-width:0}
+.table-responsive{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:0 0 var(--ck-radius) var(--ck-radius)}
+.table{min-width:640px}
+.table td,.table th{white-space:nowrap}
+.table td:first-child{white-space:normal;min-width:220px}
+.segmented{max-width:100%;overflow-x:auto}
+.segmented button{min-height:38px;white-space:nowrap}
+.filter-chip{display:inline-flex;align-items:center;justify-content:center;min-height:40px}
+.form-control,.form-select{min-height:48px;width:100%}
+.modal-dialog{margin:1rem auto;max-width:min(560px,calc(100vw - 2rem))}
+.modal-footer{gap:.5rem;flex-wrap:wrap}
+.modal-footer .btn{flex:1 1 140px;margin:0}
+.dropdown-menu{max-width:calc(100vw - 24px)}
+.settings-nav a{display:flex;align-items:center;min-height:44px}
+.switch-row{align-items:center}
+.switch-row .form-check{flex:0 0 auto;margin:0;padding-left:2.6em}
+.form-check-input{width:1.15em;height:1.15em}
+.bar-chart{gap:clamp(6px,1.6vw,22px)}
+.chart-svg{min-width:0}
+.store-product>*{min-width:0}
+.store-cta .btn{width:100%}
+.social-pill{min-height:38px}
+.auth-card{width:100%}
+@media(min-width:992px) and (max-width:1279.98px){
+  :root{--ck-sidebar-width:232px}
+  .search-box{min-width:min(280px,32vw)}
+  .page-wrap{padding:28px 24px}
+}
+@media(max-width:991.98px){
+  .sidebar{width:min(300px,86vw)}
+  .settings-nav{display:flex;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+  .settings-nav a{white-space:nowrap;flex:0 0 auto}
+  .auth-visual{min-height:0}
+}
+@media(max-width:767.98px){
+  .topbar{padding:12px 14px;min-height:68px}
+  .page-wrap{padding:20px 14px 36px}
+  .card-pad{padding:18px}
+  h1{font-size:clamp(1.55rem,7vw,2rem)}
+  .btn{min-height:46px}
+  .btn-sm{min-height:42px}
+  .filter-chip{min-height:44px}
+  .segmented button{min-height:42px}
+  .side-link{min-height:48px}
+  .calendar-day{min-height:82px}
+  .bar-chart{height:190px}
+  .storefront{padding:18px 12px 44px}
+  .store-hero{padding:28px 16px}
+  .auth-visual{padding:28px 22px}
+  .glass-stat{padding:14px}
+}
+@media(max-width:575.98px){
+  .topbar .dropdown .btn{padding:.3rem;border-radius:50%}
+  .topbar .avatar.sm{width:36px;height:36px}
+  .kpi-icon{width:42px;height:42px;border-radius:12px}
+  .kpi-value{font-size:1.5rem}
+  .product-thumb{height:132px}
+  .store-product{grid-template-columns:76px minmax(0,1fr);padding:12px}
+  .store-product .product-thumb{height:76px;font-size:1.2rem}
+  .list-row{align-items:flex-start}
+  .task{padding:12px}
+  .empty-state{padding:34px 16px}
+  .component-demo{padding:18px}
+  .switch-row{gap:12px}
+  .switch-row .btn{flex:0 0 auto}
+}
+@media(max-width:380px){
+  .topbar{gap:8px;padding-inline:10px}
+  .icon-btn{width:42px;height:42px;flex-basis:42px}
+  .page-wrap{padding-inline:12px}
+  .card-pad{padding:16px}
+  .btn{padding-inline:.8rem}
+  .calendar-day{min-height:72px;padding:6px}
+  .calendar-event{font-size:.58rem;padding:3px 4px}
+  .store-product{grid-template-columns:64px minmax(0,1fr);gap:10px}
+  .store-product .product-thumb{height:64px}
+  .avatar.lg{width:72px;height:72px}
+}
+.page-wrap .d-flex.gap-2{flex-wrap:wrap}
+.page-wrap .d-flex.gap-2>.btn{flex:1 1 auto}
+@media(min-width:576px){.page-wrap .d-flex.gap-2>.btn{flex:0 1 auto}}
